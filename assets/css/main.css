@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(198, 197, 196);
+  text-align: center;
+}
+.row {
+  width: 100%;
+  margin: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.BookMarkFrom {
+  width: 60%;
+}
+
+form .col-auto {
+  margin-bottom: 15px;
+}
+form button {
+  width: 100%;
+}
+
+table {
+  width: 80%;
+  margin: 20px;
+  border-collapse: collapse;
+}
+.searchInput {
+  margin: auto;
+}

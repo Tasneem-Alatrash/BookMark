@@ -1,0 +1,9 @@
+const params = new URLSearchParams(location.search);
+const id = params.get("id");
+const sites = JSON.parse(localStorage.getItem("sites"));
+const site = sites[id];
+document.querySelector(".site-Name").textContent = site.SiteName;
+document.querySelector(".site-Name2").textContent = site.SiteName;
+document.querySelector(".URL").textContent = site.SiteURL;
+document.querySelector(".UEmail").textContent = site.email;
+document.querySelector(".UPassword").textContent = site.password;

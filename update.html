@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/update.css">
+</head>
+
+<body>
+    <nav class="navbar" style="background-color: #e3f2fd;" data-bs-theme="light">
+        <a class="navbar-brand" href="./index.html">Book Mark</a>
+        <a href="#" class="nav-item nav-link"><span class="site-Name"></span></a>
+
+    </nav>
+    <div class="row">
+        <form class="BookMarkFrom">
+            <div class="col-auto">
+                <input type="text" name="siteName" class="form-control Name" id="inputName"
+                    placeholder="Enter Site Name" />
+                <p class="NameError mt-3 text-danger"></p>
+            </div>
+            <div class="col-auto">
+                <input type="text" name="URL" class="form-control URL" id="inputURL" placeholder="Enter site URL" />
+                <p class="URLError mt-3 text-danger"></p>
+            </div>
+            <div class="col-auto">
+                <input type="email" name="email" class="form-control email" id="inputEmail" placeholder="Enter email" />
+                <p class="EmailError mt-3 text-danger"></p>
+            </div>
+            <div class="col-auto">
+                <input type="password" name="password" class="form-control password" id="inputPassword2"
+                    placeholder="Password" />
+                <p class="PasswordError mt-3 text-danger"></p>
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-outline-primary">update</button>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./assets/js/update.js"></script>
+</body>
+
+</html>
