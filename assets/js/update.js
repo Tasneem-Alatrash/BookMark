@@ -6,12 +6,13 @@ const inputs = document.querySelectorAll(".form-control");
 const BookMarkFrom = document.querySelector(".BookMarkFrom");
 
 const validateSiteName = () => {
-  const regex = /^[A-z][a-zA-Z]{2,12}$/;
+  const regex = /^[A-Z][a-zA-Z]{2,12}$/;
 
   if (!regex.test(inputs[0].value)) {
     inputs[0].classList.add("is-invalid");
     inputs[0].classList.remove("is-valid");
-    document.querySelector(".NameError").textContent = "invalid Site Name";
+    document.querySelector(".NameError").textContent =
+      "Site name must start with a capital letter and contain only letters (3–13 characters).";
     return false;
   } else {
     inputs[0].classList.add("is-valid");
@@ -27,7 +28,8 @@ const validateSiteEmail = () => {
   if (!regex.test(inputs[2].value)) {
     inputs[2].classList.add("is-invalid");
     inputs[2].classList.remove("is-valid");
-    document.querySelector(".EmailError").textContent = "invalid Site Email";
+    document.querySelector(".EmailError").textContent =
+      "Please enter a valid email address in the format: example@domain.com.";
     return false;
   } else {
     inputs[2].classList.add("is-valid");
@@ -42,7 +44,8 @@ const validateSiteURL = () => {
   if (!regex.test(inputs[1].value)) {
     inputs[1].classList.add("is-invalid");
     inputs[1].classList.remove("is-valid");
-    document.querySelector(".URLError").textContent = "invalid Site URL";
+    document.querySelector(".URLError").textContent =
+      "Please enter a valid website URL starting with 'www.' such as www.example.com.";
     return false;
   } else {
     inputs[1].classList.add("is-valid");
